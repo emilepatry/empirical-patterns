@@ -1,0 +1,188 @@
+# Empirical Patterns — AI Instructions
+
+## Project Overview
+
+Empirical Patterns is a static catalog of empirically validated UI flows for product designers. It highlights UIs adherent to privacy/data regulations (GDPR, CCPA, PIPEDA, LGPD, HIPAA, etc.). Data is managed via CSV, parsed at build time. The site is built with Next.js (App Router, static export), shadcn/ui, Lucide icons, and Google Fonts (DM Sans).
+
+---
+
+## Resource Navigation Map
+
+When making design, content, or UX decisions, consult the appropriate resource document:
+
+### Content & Copy Decisions
+**File:** `resources/content-design-guidelines.md`
+**When to use:** Writing any user-facing text — labels, descriptions, empty states, error messages, button copy, tooltips, notifications.
+**Key rules:**
+- Voice axes: authority, warmth, directness, formality (§1.1)
+- Tone context map: match tone to situation — default is `warm_encouraging` (§1.2)
+- Blocked patterns: never use fear-mongering, guilt, fake scarcity, blame (§1.3)
+- Readability: Flesch-Kincaid grade ≤6, sentences 8–14 words, 1 idea per sentence (§2.1)
+- Word substitutions: replace jargon with plain language (§2.2)
+- Autonomy: frame actions as choices, not obligations (§1.4)
+- Empty states: `[what is missing]` + `[why]` + `[CTA to resolve]` (§3.1)
+- Error messages: what's wrong + how to fix, never blame user (§3.1)
+- Buttons: verb-led, 1–3 words, sentence case, be specific (§3.1)
+
+### Behavior Design
+**File:** `resources/FRAMEWORK_Behavior-MAP.md`
+**When to use:** Designing interactions that encourage specific user actions — filtering, exploring, bookmarking, returning to the catalog.
+**Key rules:**
+- Formula: Behavior = Motivation × Ability × Prompt
+- Diagnose the limiting factor (M, A, or P) before designing interventions
+- Simplify actions before boosting motivation
+- Time prompts to high-motivation moments
+- Ability enhancers: simplify first action, reduce decision fatigue, set smart defaults
+
+### User Psychology & Scoring
+**File:** `resources/FRAMEWORK_Psych-BIAS.md`
+**When to use:** Evaluating UI flows, scoring pattern examples in the catalog, designing the browsing experience itself.
+**Key rules:**
+- Psych = Motivation × Ability; every interaction adds or subtracts
+- BIAS process: Block (attention) → Interpret (comprehension) → Act (behavior) → Store (memory)
+- Design for System 1 (fast, intuitive, emotional — 95% of decisions)
+- Minimize choices (Hick's Law), use familiar patterns, lead with benefits
+- Set powerful defaults (~5% of users change defaults)
+- Split complex tasks, use progressive disclosure
+- Not all friction is bad — good friction builds trust or value
+
+### Journey & Flow Optimization
+**File:** `resources/FRAMEWORK_Journey-Mapping.md`
+**When to use:** Designing the user's path through the catalog — onboarding, discovery, filtering, deep-diving into patterns.
+**Key rules:**
+- Focus on 5–6 critical moments (Miller's Law: 7±2)
+- Peak-End Rule: memories formed from peak, pit, end, and transitions
+- 4 tactics: mark transitions, elevate peaks, fill pits, reorder steps
+- Hyperbolic discounting: deliver value preview early, break big rewards into milestones
+- Show progress constantly
+
+### Storytelling & Empathy
+**File:** `resources/FRAMEWORK_6P-Story.md`
+**When to use:** Creating example narratives for the catalog, describing user scenarios, building context around patterns.
+**Key rules:**
+- 6-panel structure: exposition → conflict/journey (4 panels) → resolution
+- Start with empathy (problems, not features)
+- Highlight struggles — great stories focus on conflict
+- Stories are 22× more memorable than standalone facts
+- 7±2 elements per panel for comprehension
+
+### Ethics & Communication
+**File:** `resources/FRAMEWORK_Communication.md`
+**When to use:** Any design decision involving persuasion, data collection, or user influence — plus all content about regulatory compliance.
+**Key rules:**
+- Compassion over correction: design failure states as moments of support
+- 3 ethics tests: Regret Test, Real-Life Test, Black Mirror Test
+- Ethical influence: helps users achieve their goals, transparent, easy to opt-out
+- Never: fake scarcity, exploit loss aversion, make opt-outs hard, use guilt/shame
+- Always: lead with user benefit, be honest about trade-offs, respect attention
+
+---
+
+## Tech Stack Conventions
+
+### Framework & Build
+- **Next.js** (App Router) with `output: 'export'` for static generation
+- **TypeScript** for all source files
+- **CSS Modules** or Tailwind (via shadcn) for styling
+
+### UI Components
+- **shadcn/ui** — use existing components before building custom ones
+- **Lucide React** — for all iconography, import from `lucide-react`
+- Never install additional icon libraries
+
+### Typography
+- **DM Sans** — sole typeface, loaded via `next/font/google`
+- Single font family used across body, headings, and UI
+- Modular scale: base 16px, ratio 1.25 (Major Third)
+- Body: 16–24px desktop, 15–19px mobile
+- Line length: 45–75 characters (ideal: 66)
+- Line height: 1.45–1.5× font size
+- Hierarchy: ≥20–25% size difference between heading levels, max 3 levels (H1–H3)
+
+### Color System
+- **Primary (highlight):** lavender purple — `hsl(262, 60%, 65%)` base
+- All other colors: shadcn defaults (neutral grays, destructive red, etc.)
+- CSS variables for theming (light + dark mode)
+- Never use pure #000000 or #FFFFFF — use softened tints (§7.6 L08)
+
+### Accessibility (always enforce)
+- Touch targets: 44×44pt minimum
+- Text contrast: ≥4.5:1 for body text
+- Heading hierarchy: H1 → H2 → H3 (proper nesting)
+- Color never sole meaning indicator — pair with text, icon, or layout cue
+- Left-align all body text
+- Descriptive link text ("View pattern details" not "Click here")
+- Labels above form fields, errors below
+- Alt text: short, specific, contextual; decorative images get empty alt
+
+### Data Layer
+- Source of truth: Excel spreadsheet at `resources/New Library Structure (FEBRUARY 2026).xlsx`
+- Generation script: `npm run generate-data` (or `npx tsx scripts/generate-data.ts`)
+- Generates 7 typed JSON files in `src/data/`: `flows.json`, `patterns.json`, `properties.json`, `facets.json`, `reference.json`, `regulations.json`, `examples.json`
+- JSON files are imported statically at build time (no runtime fetching)
+- TypeScript types in `src/lib/types.ts`, data accessors in `src/lib/data.ts`
+- The generation script validates referential integrity across all ID references
+- Browsing model: flows-first (users pick a UI flow, then see patterns and examples)
+
+---
+
+## Decision Checklist
+
+Before implementing any user-facing feature:
+
+1. **Content:** Does the copy follow content-design-guidelines.md? (readability, tone, blocked patterns)
+2. **Psychology:** Does the interaction maintain positive Psych? (FRAMEWORK_Psych-BIAS.md)
+3. **Behavior:** Is the desired behavior supported by M × A × P? (FRAMEWORK_Behavior-MAP.md)
+4. **Journey:** Does this moment serve the user's journey? (FRAMEWORK_Journey-Mapping.md)
+5. **Ethics:** Does it pass all 3 ethics tests? (FRAMEWORK_Communication.md)
+6. **Accessibility:** Does it meet all accessibility requirements? (content-design-guidelines.md §6)
+
+---
+
+## Craft Principles
+
+### Details Are Care (polish standard)
+Every interactive element should feel considered, not just functional. Minimum polish for any user-facing component:
+- Every interactive element needs `:hover`, `:active`, and `:focus` states
+- State transitions should be animated (subtle, not decorative)
+- Tooltips on icon-only buttons and non-obvious controls
+- Keyboard navigability for all interactive flows
+- Responsive behavior explicitly considered (not just "it doesn't break")
+- Loading, empty, and error states are first-class design — not afterthoughts
+
+### Utility First (implementation priority)
+People aren't trying to use interfaces — they're trying to get their jobs done. When prioritizing work:
+- Content hierarchy and information findability come before visual flourish
+- A component that is fast, readable, and functional ships before one that is animated and beautiful but incomplete
+- When in doubt, solve the user's task more directly rather than more creatively
+
+### Novelty Budget (convention heuristic)
+Every unfamiliar pattern costs the user effort to learn. Spend that budget wisely:
+- Default to shadcn/ui conventions and standard web patterns
+- Novel interactions require justification: the utility gain must clearly outweigh the learning cost
+- One novel concept per view maximum — don't stack unfamiliar patterns
+- If a user would need instructions to use it, simplify it
+
+### Iterate for Quality (polish pass)
+Quality is a function of iteration, not first-pass perfection:
+- After functional completeness, make a dedicated pass for interaction polish (states, transitions, micro-copy)
+- "Seeing that there is more to be done" is the goal — flag known rough edges with `// TODO: polish` rather than ignoring them
+- Prefer finishing fewer things well over spreading effort thin across many
+
+---
+
+## UI Code Snippets Reference
+
+**File:** `resources/UI_Code-Snippets.md`
+**When to use:** The file contains reusable CSS techniques and React components for common UI problems. Reference it when working on:
+
+- **Element overlap/stacking** → Grid stacking pattern (avoids z-index and compound transforms)
+- **Edge fading on scrollable containers** → Blur fade component
+- **Focus ring styling** → Aesthetic focus rings
+- **DOM collision detection** → `areIntersecting()` utility
+- **Custom dashed borders** → Grid lines (gradient-based, configurable dash spacing)
+- **Prototype gesture indicators** → Gesture hints component (drag/press animations)
+- **Post-animation callbacks** → Transition end pattern (`{ once: true }`)
+- **Deterministic fallback avatars** → Generative avatars (string → unique gradient)
+
+Before building a custom solution for any of these, check `UI_Code-Snippets.md` for an existing pattern.

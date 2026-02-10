@@ -1,0 +1,558 @@
+{
+  "categories": {
+    "product_type": {
+      "id": "product_type",
+      "label": "Product / interface type",
+      "multiSelect": true,
+      "sortOrder": 1,
+      "values": [
+        {
+          "id": "PROD-01",
+          "label": "Consumer app (B2C)",
+          "definition": "End-user product experience for consumers.",
+          "defaultSelected": false,
+          "notes": "Includes mobile/web apps used directly by individuals.",
+          "sortOrder": 1
+        },
+        {
+          "id": "PROD-02",
+          "label": "Enterprise app (B2B)",
+          "definition": "Product used primarily by organizations or employees in a work context.",
+          "defaultSelected": false,
+          "notes": "Often involves admin roles and multi-user data access.",
+          "sortOrder": 2
+        },
+        {
+          "id": "PROD-03",
+          "label": "Admin console",
+          "definition": "Administrative interface for managing users, data, settings, policy, or access.",
+          "defaultSelected": false,
+          "notes": "Commonly needs auditability/traceability examples.",
+          "sortOrder": 3
+        },
+        {
+          "id": "PROD-04",
+          "label": "Marketplace / platform",
+          "definition": "Two-sided or multi-sided platform where multiple parties interact (buyers/sellers/creators).",
+          "defaultSelected": false,
+          "notes": "Sharing/visibility and data transfer are common.",
+          "sortOrder": 4
+        },
+        {
+          "id": "PROD-05",
+          "label": "Public-facing website",
+          "definition": "Website experience primarily for information, browsing, and web interactions.",
+          "defaultSelected": false,
+          "notes": "Includes cookie/tracking and contact forms.",
+          "sortOrder": 5
+        },
+        {
+          "id": "PROD-06",
+          "label": "Companion device UI (embedded)",
+          "definition": "UI paired with a physical device or embedded system (e.g., device setup app, embedded UI).",
+          "defaultSelected": false,
+          "notes": "Often intersects with IoT devices and pairing flows.",
+          "sortOrder": 6
+        }
+      ]
+    },
+    "org_type": {
+      "id": "org_type",
+      "label": "Organization type",
+      "multiSelect": true,
+      "sortOrder": 2,
+      "values": [
+        {
+          "id": "ORG-01",
+          "label": "For-profit",
+          "definition": "Commercial organization providing goods/services.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 1
+        },
+        {
+          "id": "ORG-02",
+          "label": "Nonprofit",
+          "definition": "Mission-driven organization (charity/nonprofit).",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 2
+        },
+        {
+          "id": "ORG-03",
+          "label": "Government / public agency",
+          "definition": "Public sector organization providing services/regulation.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 3
+        },
+        {
+          "id": "ORG-04",
+          "label": "Educational institution",
+          "definition": "School/college/university or education provider.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 4
+        },
+        {
+          "id": "ORG-05",
+          "label": "Healthcare provider organization",
+          "definition": "Clinical provider (hospital/clinic) or healthcare delivery org.",
+          "defaultSelected": false,
+          "notes": "Useful when later adding HIPAA context.",
+          "sortOrder": 5
+        }
+      ]
+    },
+    "sector": {
+      "id": "sector",
+      "label": "Regulated sector",
+      "multiSelect": true,
+      "sortOrder": 3,
+      "values": [
+        {
+          "id": "SEC-01",
+          "label": "Healthcare",
+          "definition": "Health services, patient data, clinical contexts.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 1
+        },
+        {
+          "id": "SEC-02",
+          "label": "Financial",
+          "definition": "Banking, lending, insurance, investing, payments/fintech.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 2
+        },
+        {
+          "id": "SEC-03",
+          "label": "Education",
+          "definition": "Student data and education records contexts.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 3
+        },
+        {
+          "id": "SEC-04",
+          "label": "Government / public sector",
+          "definition": "Government services and citizen data contexts.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 4
+        },
+        {
+          "id": "SEC-05",
+          "label": "Employment / workplace",
+          "definition": "HR, employer/employee data and workplace tools.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 5
+        },
+        {
+          "id": "SEC-06",
+          "label": "Telecommunications",
+          "definition": "Network/service provider contexts.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 6
+        },
+        {
+          "id": "SEC-07",
+          "label": "None / general consumer",
+          "definition": "General consumer context without a specific regulated sector focus.",
+          "defaultSelected": false,
+          "notes": "Use when sector is not a major differentiator.",
+          "sortOrder": 7
+        }
+      ]
+    },
+    "jurisdiction": {
+      "id": "jurisdiction",
+      "label": "Jurisdiction",
+      "multiSelect": true,
+      "sortOrder": 4,
+      "values": [
+        {
+          "id": "JUR-01",
+          "label": "EU/EEA",
+          "definition": "European Union / European Economic Area context.",
+          "defaultSelected": false,
+          "notes": "GDPR primary.",
+          "sortOrder": 1
+        },
+        {
+          "id": "JUR-02",
+          "label": "UK",
+          "definition": "United Kingdom context.",
+          "defaultSelected": false,
+          "notes": "UK GDPR / DPA.",
+          "sortOrder": 2
+        },
+        {
+          "id": "JUR-03",
+          "label": "US (optionally California)",
+          "definition": "United States context; optionally used for California-specific considerations.",
+          "defaultSelected": false,
+          "notes": "Keep unexpanded for now.",
+          "sortOrder": 3
+        },
+        {
+          "id": "JUR-04",
+          "label": "Canada",
+          "definition": "Canadian context.",
+          "defaultSelected": false,
+          "notes": "Useful for PIPEDA-style expansion later.",
+          "sortOrder": 4
+        }
+      ]
+    },
+    "surface": {
+      "id": "surface",
+      "label": "Surface",
+      "multiSelect": true,
+      "sortOrder": 5,
+      "values": [
+        {
+          "id": "SURF-01",
+          "label": "Web",
+          "definition": "Browser-based experience on desktop or mobile.",
+          "defaultSelected": false,
+          "notes": "Use with Devices=Desktop/Mobile/Tablet as needed.",
+          "sortOrder": 1
+        },
+        {
+          "id": "SURF-02",
+          "label": "Mobile Web",
+          "definition": "Mobile-optimized web experience accessed via mobile browser.",
+          "defaultSelected": false,
+          "notes": "Distinguish from native iOS/Android when relevant.",
+          "sortOrder": 2
+        },
+        {
+          "id": "SURF-03",
+          "label": "iOS",
+          "definition": "Native iOS application experience.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 3
+        },
+        {
+          "id": "SURF-04",
+          "label": "Android",
+          "definition": "Native Android application experience.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 4
+        },
+        {
+          "id": "SURF-05",
+          "label": "Desktop app",
+          "definition": "Native desktop application (Windows/macOS/Linux).",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 5
+        },
+        {
+          "id": "SURF-06",
+          "label": "PWA",
+          "definition": "Progressive Web App installed/used like an app.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 6
+        },
+        {
+          "id": "SURF-07",
+          "label": "Embedded webview",
+          "definition": "Web content rendered inside a host app webview.",
+          "defaultSelected": false,
+          "notes": "Common in OAuth, payments, embedded policy views.",
+          "sortOrder": 7
+        },
+        {
+          "id": "SURF-08",
+          "label": "XR app (native)",
+          "definition": "Native application on an XR device platform.",
+          "defaultSelected": false,
+          "notes": "Use with Device=XR.",
+          "sortOrder": 8
+        }
+      ]
+    },
+    "device": {
+      "id": "device",
+      "label": "Device",
+      "multiSelect": true,
+      "sortOrder": 6,
+      "values": [
+        {
+          "id": "DEV-01",
+          "label": "Mobile",
+          "definition": "Smartphone form factor.",
+          "defaultSelected": true,
+          "notes": "Default selected.",
+          "sortOrder": 1
+        },
+        {
+          "id": "DEV-02",
+          "label": "Tablet",
+          "definition": "Tablet form factor.",
+          "defaultSelected": true,
+          "notes": "Default selected.",
+          "sortOrder": 2
+        },
+        {
+          "id": "DEV-03",
+          "label": "Desktop",
+          "definition": "Laptop/desktop form factor.",
+          "defaultSelected": true,
+          "notes": "Default selected.",
+          "sortOrder": 3
+        },
+        {
+          "id": "DEV-04",
+          "label": "Wearable",
+          "definition": "Watch/fitness band wearable devices.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 4
+        },
+        {
+          "id": "DEV-05",
+          "label": "XR",
+          "definition": "VR/AR/MR headsets.",
+          "defaultSelected": false,
+          "notes": "Pair with Surface=SURF-08 or Web where applicable.",
+          "sortOrder": 5
+        },
+        {
+          "id": "DEV-06",
+          "label": "TV & Console",
+          "definition": "Smart TV, streaming devices, game consoles.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 6
+        },
+        {
+          "id": "DEV-07",
+          "label": "Voice & Smart Speakers",
+          "definition": "Voice assistants and smart displays/speakers.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 7
+        },
+        {
+          "id": "DEV-08",
+          "label": "IoT & Embedded",
+          "definition": "Home/industrial devices: sensors, thermostats, cameras, appliances.",
+          "defaultSelected": false,
+          "notes": "Often paired with Companion device UI.",
+          "sortOrder": 8
+        },
+        {
+          "id": "DEV-09",
+          "label": "Public / Shared Terminals",
+          "definition": "Kiosks, POS, shared in-store tablets/terminals.",
+          "defaultSelected": false,
+          "notes": "Shared-session flows common.",
+          "sortOrder": 9
+        }
+      ]
+    },
+    "data_type": {
+      "id": "data_type",
+      "label": "Data types involved",
+      "multiSelect": true,
+      "sortOrder": 7,
+      "values": [
+        {
+          "id": "DATA-01",
+          "label": "Identity & account identifiers",
+          "definition": "IDs used to identify an account or person (username, account ID, device ID).",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 1
+        },
+        {
+          "id": "DATA-02",
+          "label": "Contact info",
+          "definition": "Email, phone number, address, contact channels.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 2
+        },
+        {
+          "id": "DATA-03",
+          "label": "Health data",
+          "definition": "Health status, symptoms, treatments, patient data.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 3
+        },
+        {
+          "id": "DATA-04",
+          "label": "Financial data (banking)",
+          "definition": "Bank account details, financial account data, credit history.",
+          "defaultSelected": false,
+          "notes": "Distinct from payments/billing artifacts.",
+          "sortOrder": 4
+        },
+        {
+          "id": "DATA-05",
+          "label": "Payments / billing data",
+          "definition": "Card details (tokenized), billing address, invoices, receipts, transaction records.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 5
+        },
+        {
+          "id": "DATA-06",
+          "label": "Location",
+          "definition": "Precise/approximate location, location history, geofencing.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 6
+        },
+        {
+          "id": "DATA-07",
+          "label": "Biometrics",
+          "definition": "Fingerprint/face/voice biometrics and biometric identifiers.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 7
+        },
+        {
+          "id": "DATA-08",
+          "label": "Communications content",
+          "definition": "Message content, emails, chat logs, call metadata/content.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 8
+        },
+        {
+          "id": "DATA-09",
+          "label": "Media (photos/video/audio)",
+          "definition": "User-generated or captured media files.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 9
+        },
+        {
+          "id": "DATA-10",
+          "label": "Government ID",
+          "definition": "Passport/driver’s license/SSN-equivalent IDs and scans.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 10
+        },
+        {
+          "id": "DATA-11",
+          "label": "Usage / analytics data",
+          "definition": "Telemetry, interaction logs, engagement, behavioral signals.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 11
+        }
+      ]
+    },
+    "risk_context": {
+      "id": "risk_context",
+      "label": "Risk context",
+      "multiSelect": true,
+      "sortOrder": 8,
+      "values": [
+        {
+          "id": "RISK-01",
+          "label": "High sensitivity data present",
+          "definition": "The flow involves collection/use of inherently sensitive data types (e.g., health, biometrics, government ID, precise location, financial account data).",
+          "examples": "ID verification, health intake, biometrics unlock, location history.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 1
+        },
+        {
+          "id": "RISK-02",
+          "label": "Public or broad visibility",
+          "definition": "User actions can make data/content public, widely visible, searchable, or discoverable beyond an intended small audience.",
+          "examples": "Publishing publicly, “anyone with link,” public profile discoverability.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 2
+        },
+        {
+          "id": "RISK-03",
+          "label": "Third-party sharing or external transfer",
+          "definition": "Data is shared with vendors/partners/integrations or transferred outside the primary service boundary.",
+          "examples": "OAuth integration connect, payment processor handoff, export to third party.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 3
+        },
+        {
+          "id": "RISK-04",
+          "label": "Persistent tracking or profiling",
+          "definition": "The experience enables ongoing tracking, behavioral profiling, personalization modeling, or ad attribution across sessions.",
+          "examples": "Ad/tracking controls, personalization settings, cross-site cookies.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 4
+        },
+        {
+          "id": "RISK-05",
+          "label": "Identity assurance / impersonation risk",
+          "definition": "The flow relates to authentication strength, account takeover prevention, recovery, or verification that impacts identity integrity.",
+          "examples": "MFA setup, password reset, device session review, step-up verification.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 5
+        },
+        {
+          "id": "RISK-06",
+          "label": "Irreversible or hard-to-undo action",
+          "definition": "User choices have irreversible or difficult-to-reverse consequences (data deletion, publishing, exporting, terminating access).",
+          "examples": "Delete request, export portability, publish to broad audience.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 6
+        },
+        {
+          "id": "RISK-07",
+          "label": "Shared access environment",
+          "definition": "The experience occurs on a shared device/account or supports multiple profiles, creating cross-user exposure risk.",
+          "examples": "Kiosk flows, household profiles, shared tablets in-store.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 7
+        },
+        {
+          "id": "RISK-08",
+          "label": "Power imbalance or dependency context",
+          "definition": "The user may have constrained choice due to institutional or relational dependency (workplace, school, government services, caregiver).",
+          "examples": "Employee tools, student portals, benefits systems, caregiver-managed accounts.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 8
+        },
+        {
+          "id": "RISK-09",
+          "label": "Safety-critical or high-stakes outcome",
+          "definition": "Misuse or disclosure could plausibly cause physical safety risk, legal risk, or severe personal harm.",
+          "examples": "Domestic safety features, sensitive location, legal/immigration status workflows.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 9
+        },
+        {
+          "id": "RISK-10",
+          "label": "Fraud / financial harm exposure",
+          "definition": "The flow can expose the user to fraud, financial loss, or account/payment abuse.",
+          "examples": "Checkout, billing changes, refunds, chargebacks, phishing-prone comms.",
+          "defaultSelected": false,
+          "notes": "",
+          "sortOrder": 10
+        }
+      ]
+    }
+  }
+}

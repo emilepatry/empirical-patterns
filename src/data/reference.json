@@ -1,0 +1,635 @@
+{
+  "evidence": {
+    "E-01": {
+      "id": "E-01",
+      "title": "WP29 Guidelines on Transparency (WP260 rev.01)",
+      "year": "2018",
+      "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/article-29-working-party-guidelines-transparency-under-regulation_en",
+      "evidenceType": "guideline",
+      "appliesToPatternIds": [
+        "PAT-01",
+        "PAT-02",
+        "PAT-09"
+      ],
+      "appliesToPropertyIds": [
+        "PROP-04",
+        "PROP-05",
+        "PROP-06"
+      ],
+      "notes": "Plain language, accessibility, layered/progressive disclosure expectations. (European Data Protection Board)"
+    },
+    "E-02": {
+      "id": "E-02",
+      "title": "EDPB Guidelines 05/2020 on Consent",
+      "year": "2020",
+      "url": "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_202005_consent_en.pdf",
+      "evidenceType": "guideline",
+      "appliesToPatternIds": [
+        "PAT-03",
+        "PAT-04",
+        "PAT-06",
+        "PAT-08"
+      ],
+      "appliesToPropertyIds": [
+        "PROP-01",
+        "PROP-02",
+        "PROP-03",
+        "PROP-07",
+        "PROP-06"
+      ],
+      "notes": "Valid consent, no pre-ticked boxes, withdrawal, “freely given” implications for choice architecture. (European Data Protection Board)"
+    },
+    "E-03": {
+      "id": "E-03",
+      "title": "EDPB Guidelines 4/2019 on Data Protection by Design and by Default (Art. 25)",
+      "year": "2020",
+      "url": "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_201904_dataprotection_by_design_and_by_default_v2.0_en.pdf",
+      "evidenceType": "guideline",
+      "appliesToPatternIds": [
+        "PAT-08",
+        "PAT-05",
+        "PAT-09"
+      ],
+      "appliesToPropertyIds": [
+        "PROP-03",
+        "PROP-06"
+      ],
+      "notes": "Defaults/minimization and design-time controls. (European Data Protection Board)"
+    },
+    "E-04": {
+      "id": "E-04",
+      "title": "EDPB Guidelines 03/2022 on Deceptive Design Patterns (social media) v2.0",
+      "year": "2023",
+      "url": "https://www.edpb.europa.eu/system/files/2023-02/edpb_03-2022_guidelines_on_deceptive_design_patterns_in_social_media_platform_interfaces_v2_en_0.pdf",
+      "evidenceType": "guideline",
+      "appliesToPatternIds": [
+        "PAT-03",
+        "PAT-05",
+        "PAT-06",
+        "PAT-09"
+      ],
+      "appliesToPropertyIds": [
+        "PROP-01",
+        "PROP-02",
+        "PROP-04",
+        "PROP-06"
+      ],
+      "notes": "Identifies UI practices that undermine GDPR-aligned user choice and transparency. (European Data Protection Board)"
+    },
+    "E-05": {
+      "id": "E-05",
+      "title": "Nielsen Norman Group: 10 Usability Heuristics",
+      "year": "1994/2020",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "evidenceType": "usability",
+      "appliesToPatternIds": [],
+      "appliesToPropertyIds": [],
+      "notes": "Use as the usability basis for heuristic mapping. (Nielsen Norman Group)"
+    },
+    "E-06": {
+      "id": "E-06",
+      "title": "Schaub et al., “A Design Space for Effective Privacy Notices” (SOUPS)",
+      "year": "2015",
+      "url": "https://www.usenix.org/system/files/conference/soups2015/soups15-paper-schaub.pdf",
+      "evidenceType": "peer_reviewed",
+      "appliesToPatternIds": [
+        "PAT-01",
+        "PAT-02",
+        "PAT-09"
+      ],
+      "appliesToPropertyIds": [
+        "PROP-04",
+        "PROP-05"
+      ],
+      "notes": "Privacy notice design space; supports layered/JIT notice rationale. (USENIX)"
+    },
+    "E-07": {
+      "id": "E-07",
+      "title": "“A US-UK Usability Evaluation of Consent Management …” (ACM CHI 2023)",
+      "year": "2023",
+      "url": "https://dl.acm.org/doi/10.1145/3544548.3580725",
+      "evidenceType": "peer_reviewed",
+      "appliesToPatternIds": [
+        "PAT-03",
+        "PAT-04"
+      ],
+      "appliesToPropertyIds": [
+        "PROP-01",
+        "PROP-02"
+      ],
+      "notes": "Finds usability implications of reject/accept accessibility and banner choice design. (dl.acm.org)"
+    },
+    "E-08": {
+      "id": "E-08",
+      "title": "Biselli et al., “Supporting Informed Choices about Browser Cookies” (PoPETS)",
+      "year": "2024",
+      "url": "https://petsymposium.org/popets/2024/popets-2024-0011.pdf",
+      "evidenceType": "peer_reviewed",
+      "appliesToPatternIds": [
+        "PAT-03",
+        "PAT-04"
+      ],
+      "appliesToPropertyIds": [
+        "PROP-02",
+        "PROP-04",
+        "PROP-05"
+      ],
+      "notes": "Experimental evidence on cookie banner variants and outcomes. (petsymposium.org)"
+    },
+    "E-09": {
+      "id": "E-09",
+      "title": "Papenmeier et al., “Nudging, deceptive patterns and personal preference”",
+      "year": "2025",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0747563225000883",
+      "evidenceType": "peer_reviewed",
+      "appliesToPatternIds": [
+        "PAT-03"
+      ],
+      "appliesToPropertyIds": [
+        "PROP-01",
+        "PROP-02"
+      ],
+      "notes": "Experiments manipulating friction/highlighting in cookie consent banners. (ScienceDirect)"
+    },
+    "E-10": {
+      "id": "E-10",
+      "title": "JRC report: “Testing the Effect of the Cookie Banners on Behaviour”",
+      "year": "2016",
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC103997/jrc103997.pdf",
+      "evidenceType": "research_report",
+      "appliesToPatternIds": [
+        "PAT-03"
+      ],
+      "appliesToPropertyIds": [
+        "PROP-05"
+      ],
+      "notes": "Behavioral testing of cookie banners and engagement outcomes. (publications.jrc.ec.europa.eu)"
+    }
+  },
+  "heuristics": {
+    "H-01": {
+      "id": "H-01",
+      "name": "Visibility of system status",
+      "slug": "visibility-of-system-status",
+      "definition": "Provide timely feedback about what the system is doing.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "H-02": {
+      "id": "H-02",
+      "name": "Match between system and real world",
+      "slug": "match-between-system-and-real-world",
+      "definition": "Use language/concepts familiar to users.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "H-03": {
+      "id": "H-03",
+      "name": "User control and freedom",
+      "slug": "user-control-and-freedom",
+      "definition": "Support undo/exit and user control of actions.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "H-04": {
+      "id": "H-04",
+      "name": "Consistency and standards",
+      "slug": "consistency-and-standards",
+      "definition": "Follow conventions and be consistent in UI/labels.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "H-05": {
+      "id": "H-05",
+      "name": "Error prevention",
+      "slug": "error-prevention",
+      "definition": "Prevent errors with good constraints and defaults.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "H-06": {
+      "id": "H-06",
+      "name": "Recognition rather than recall",
+      "slug": "recognition-rather-than-recall",
+      "definition": "Make options and information visible.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "H-07": {
+      "id": "H-07",
+      "name": "Flexibility and efficiency of use",
+      "slug": "flexibility-and-efficiency-of-use",
+      "definition": "Support shortcuts and efficiency for frequent users.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "H-08": {
+      "id": "H-08",
+      "name": "Aesthetic and minimalist design",
+      "slug": "aesthetic-and-minimalist-design",
+      "definition": "Remove irrelevant detail; prioritize clarity.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "H-09": {
+      "id": "H-09",
+      "name": "Help users recognize, diagnose, recover from errors",
+      "slug": "help-users-recover-from-errors",
+      "definition": "Use clear error language and recovery steps.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    },
+    "H-10": {
+      "id": "H-10",
+      "name": "Help and documentation",
+      "slug": "help-and-documentation",
+      "definition": "Provide task-focused help when needed.",
+      "sourceUrl": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+    }
+  },
+  "expectations": {
+    "GDPR-A12-Plain-Language-Notice": {
+      "id": "GDPR-A12-Plain-Language-Notice",
+      "regulationId": "GDPR",
+      "article": "Art. 12",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/12",
+      "shortLabel": "Plain language notice",
+      "description": "Information provided in clear, plain language appropriate for the audience."
+    },
+    "GDPR-A12-Readable-Formatting": {
+      "id": "GDPR-A12-Readable-Formatting",
+      "regulationId": "GDPR",
+      "article": "Art. 12",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/12",
+      "shortLabel": "Readable formatting",
+      "description": "Information is presented in a readable, scannable format (structure, typography, hierarchy)."
+    },
+    "GDPR-A12-Accessible-Notice-Presentation": {
+      "id": "GDPR-A12-Accessible-Notice-Presentation",
+      "regulationId": "GDPR",
+      "article": "Art. 12",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/12",
+      "shortLabel": "Accessible notice presentation",
+      "description": "Notices and controls are presented accessibly (visibility, findability, accessibility considerations)."
+    },
+    "GDPR-A13-Data-Controller-Identified": {
+      "id": "GDPR-A13-Data-Controller-Identified",
+      "regulationId": "GDPR",
+      "article": "Art. 13",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/13",
+      "shortLabel": "Controller identified",
+      "description": "The data controller (and identity/contact) is disclosed in UI context where required."
+    },
+    "GDPR-A13-Data-Use-Explained-at-Collection": {
+      "id": "GDPR-A13-Data-Use-Explained-at-Collection",
+      "regulationId": "GDPR",
+      "article": "Art. 13",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/13",
+      "shortLabel": "Data use explained at collection",
+      "description": "Data use is explained at the point of collection (what happens to data and why)."
+    },
+    "GDPR-A13-Purpose-Explained-at-Collection": {
+      "id": "GDPR-A13-Purpose-Explained-at-Collection",
+      "regulationId": "GDPR",
+      "article": "Art. 13",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/13",
+      "shortLabel": "Purpose explained at collection",
+      "description": "The specific purpose(s) for collection/processing are stated at collection."
+    },
+    "GDPR-A13-Recipient-Disclosure": {
+      "id": "GDPR-A13-Recipient-Disclosure",
+      "regulationId": "GDPR",
+      "article": "Art. 13",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/13",
+      "shortLabel": "Recipient disclosure",
+      "description": "Recipients/categories of recipients are disclosed (sharing/third parties)."
+    },
+    "GDPR-A13-Retention-Info-Provided": {
+      "id": "GDPR-A13-Retention-Info-Provided",
+      "regulationId": "GDPR",
+      "article": "Art. 13",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/13",
+      "shortLabel": "Retention info provided",
+      "description": "Retention period or criteria are provided."
+    },
+    "GDPR-A13-Rights-Explained-in-UI": {
+      "id": "GDPR-A13-Rights-Explained-in-UI",
+      "regulationId": "GDPR",
+      "article": "Art. 13",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/13",
+      "shortLabel": "Rights explained in UI",
+      "description": "User rights are explained in accessible UI language and/or linked from relevant areas."
+    },
+    "GDPR-A5-Data-Use-Visible-at-Collection": {
+      "id": "GDPR-A5-Data-Use-Visible-at-Collection",
+      "regulationId": "GDPR",
+      "article": "Art. 5",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+      "shortLabel": "Data use visible at collection",
+      "description": "Transparency cues exist at the moment of collection (not only in policy)."
+    },
+    "GDPR-A5-Transparent-Data-Use-Explanation": {
+      "id": "GDPR-A5-Transparent-Data-Use-Explanation",
+      "regulationId": "GDPR",
+      "article": "Art. 5",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+      "shortLabel": "Transparent data use explanation",
+      "description": "Data use is transparently explained in a way users can understand."
+    },
+    "GDPR-A5-Purpose-Specific-Consent-Options": {
+      "id": "GDPR-A5-Purpose-Specific-Consent-Options",
+      "regulationId": "GDPR",
+      "article": "Art. 5",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+      "shortLabel": "Purpose-specific consent options",
+      "description": "Consent options align to specific purpose(s), not vague bundled processing."
+    },
+    "GDPR-A5-Purpose-Separated-Controls": {
+      "id": "GDPR-A5-Purpose-Separated-Controls",
+      "regulationId": "GDPR",
+      "article": "Art. 5",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+      "shortLabel": "Purpose-separated controls",
+      "description": "UI separates controls by purpose (no bundling)."
+    },
+    "GDPR-A5-Purpose-Explained-in-Context": {
+      "id": "GDPR-A5-Purpose-Explained-in-Context",
+      "regulationId": "GDPR",
+      "article": "Art. 5",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+      "shortLabel": "Purpose explained in context",
+      "description": "Purpose is explained contextually near the relevant control/decision."
+    },
+    "GDPR-A5-No-Hidden-Processing-UI": {
+      "id": "GDPR-A5-No-Hidden-Processing-UI",
+      "regulationId": "GDPR",
+      "article": "Art. 5",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+      "shortLabel": "No hidden processing UI",
+      "description": "UI does not conceal non-essential processing; avoids deceptive hiding."
+    },
+    "GDPR-A5-Optional-Data-Clearly-Marked": {
+      "id": "GDPR-A5-Optional-Data-Clearly-Marked",
+      "regulationId": "GDPR",
+      "article": "Art. 5",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+      "shortLabel": "Optional data clearly marked",
+      "description": "Optional fields are clearly distinguished from required fields."
+    },
+    "GDPR-A5-Non-Essential-Fields-Distinguished": {
+      "id": "GDPR-A5-Non-Essential-Fields-Distinguished",
+      "regulationId": "GDPR",
+      "article": "Art. 5",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/5",
+      "shortLabel": "Non-essential fields distinguished",
+      "description": "Non-essential fields are visually/structurally distinguished to support minimization."
+    },
+    "GDPR-A6-Processing-Basis-Explained": {
+      "id": "GDPR-A6-Processing-Basis-Explained",
+      "regulationId": "GDPR",
+      "article": "Art. 6",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/6",
+      "shortLabel": "Processing basis explained",
+      "description": "Legal basis is communicated in a usable way where relevant (per purpose/category)."
+    },
+    "GDPR-A14-Third-Party-Data-Source-Disclosed": {
+      "id": "GDPR-A14-Third-Party-Data-Source-Disclosed",
+      "regulationId": "GDPR",
+      "article": "Art. 14",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/14",
+      "shortLabel": "Third-party data source disclosed",
+      "description": "If data not obtained from the subject, the source is disclosed."
+    },
+    "GDPR-A14-Indirect-Collection-Explained": {
+      "id": "GDPR-A14-Indirect-Collection-Explained",
+      "regulationId": "GDPR",
+      "article": "Art. 14",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/14",
+      "shortLabel": "Indirect collection explained",
+      "description": "Indirect collection is explained (how/why data was obtained)."
+    },
+    "GDPR-A7-Clear-Distinguishable-Consent": {
+      "id": "GDPR-A7-Clear-Distinguishable-Consent",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Clear, distinguishable consent",
+      "description": "Consent request is clearly distinguished from other matters."
+    },
+    "GDPR-A7-Plain-Language-Consent-Copy": {
+      "id": "GDPR-A7-Plain-Language-Consent-Copy",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Plain-language consent copy",
+      "description": "Consent-related copy is understandable and specific."
+    },
+    "GDPR-A7-Granular-Consent-Options": {
+      "id": "GDPR-A7-Granular-Consent-Options",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Granular consent options",
+      "description": "Consent is granular where multiple purposes exist."
+    },
+    "GDPR-A7-No-Preselected-Consent": {
+      "id": "GDPR-A7-No-Preselected-Consent",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "No preselected consent",
+      "description": "No pre-ticked boxes or default-on non-essential consent."
+    },
+    "GDPR-A7-Explicit-Affirmative-Action": {
+      "id": "GDPR-A7-Explicit-Affirmative-Action",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Explicit affirmative action",
+      "description": "Consent is captured via explicit affirmative action."
+    },
+    "GDPR-A7-Consent-Visually-Distinct": {
+      "id": "GDPR-A7-Consent-Visually-Distinct",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Consent visually distinct",
+      "description": "Consent controls are visually distinct and not confusingly embedded."
+    },
+    "GDPR-A7-Equal-Prominence-Accept-Reject": {
+      "id": "GDPR-A7-Equal-Prominence-Accept-Reject",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Equal prominence accept/reject",
+      "description": "Accept and reject are presented with equal prominence/weight."
+    },
+    "GDPR-A7-Consent-Separate-from-Terms": {
+      "id": "GDPR-A7-Consent-Separate-from-Terms",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Consent separate from terms",
+      "description": "Consent is not bundled with T&Cs acceptance."
+    },
+    "GDPR-A7-Persistent-Consent-Withdrawal-Control": {
+      "id": "GDPR-A7-Persistent-Consent-Withdrawal-Control",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Persistent withdrawal control",
+      "description": "Withdrawal control exists persistently in settings/hub."
+    },
+    "GDPR-A7-Withdrawal-As-Easy-As-Consent": {
+      "id": "GDPR-A7-Withdrawal-As-Easy-As-Consent",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Withdrawal as easy as consent",
+      "description": "Withdrawing is as easy as giving consent."
+    },
+    "GDPR-A7-Withdrawal-Always-Accessible": {
+      "id": "GDPR-A7-Withdrawal-Always-Accessible",
+      "regulationId": "GDPR",
+      "article": "Art. 7",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/7",
+      "shortLabel": "Withdrawal always accessible",
+      "description": "Withdrawal control is always accessible / not hidden."
+    },
+    "GDPR-A15-Data-Access-Entry-Point": {
+      "id": "GDPR-A15-Data-Access-Entry-Point",
+      "regulationId": "GDPR",
+      "article": "Art. 15",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+      "shortLabel": "Data access entry point",
+      "description": "Clear entry point to request/view personal data."
+    },
+    "GDPR-A15-View-Personal-Data-UI": {
+      "id": "GDPR-A15-View-Personal-Data-UI",
+      "regulationId": "GDPR",
+      "article": "Art. 15",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+      "shortLabel": "View personal data UI",
+      "description": "UI allows viewing personal data held."
+    },
+    "GDPR-A15-Processing-Overview-Visible": {
+      "id": "GDPR-A15-Processing-Overview-Visible",
+      "regulationId": "GDPR",
+      "article": "Art. 15",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+      "shortLabel": "Processing overview visible",
+      "description": "UI provides overview of processing categories/uses."
+    },
+    "GDPR-A16-Editable-Personal-Data": {
+      "id": "GDPR-A16-Editable-Personal-Data",
+      "regulationId": "GDPR",
+      "article": "Art. 16",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/16",
+      "shortLabel": "Editable personal data",
+      "description": "UI supports editing/correction of personal data."
+    },
+    "GDPR-A16-Update-Data-Flow-Available": {
+      "id": "GDPR-A16-Update-Data-Flow-Available",
+      "regulationId": "GDPR",
+      "article": "Art. 16",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/16",
+      "shortLabel": "Update data flow available",
+      "description": "End-to-end rectification flow exists."
+    },
+    "GDPR-A17-Delete-Data-Request-UI": {
+      "id": "GDPR-A17-Delete-Data-Request-UI",
+      "regulationId": "GDPR",
+      "article": "Art. 17",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/17",
+      "shortLabel": "Delete data request UI",
+      "description": "UI supports deletion request (data/records)."
+    },
+    "GDPR-A17-Account-Deletion-Path-Visible": {
+      "id": "GDPR-A17-Account-Deletion-Path-Visible",
+      "regulationId": "GDPR",
+      "article": "Art. 17",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/17",
+      "shortLabel": "Account deletion path visible",
+      "description": "Clear account deletion path exists."
+    },
+    "GDPR-A17-Deletion-Scope-Explained": {
+      "id": "GDPR-A17-Deletion-Scope-Explained",
+      "regulationId": "GDPR",
+      "article": "Art. 17",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/17",
+      "shortLabel": "Deletion scope explained",
+      "description": "Scope/impacts of deletion are explained."
+    },
+    "GDPR-A18-Processing-Restriction-Option": {
+      "id": "GDPR-A18-Processing-Restriction-Option",
+      "regulationId": "GDPR",
+      "article": "Art. 18",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/18",
+      "shortLabel": "Restriction option",
+      "description": "Option exists to restrict processing."
+    },
+    "GDPR-A18-Restricted-State-Explained": {
+      "id": "GDPR-A18-Restricted-State-Explained",
+      "regulationId": "GDPR",
+      "article": "Art. 18",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/18",
+      "shortLabel": "Restricted state explained",
+      "description": "Restricted state is explained to user."
+    },
+    "GDPR-A20-Data-Export-Available": {
+      "id": "GDPR-A20-Data-Export-Available",
+      "regulationId": "GDPR",
+      "article": "Art. 20",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/20",
+      "shortLabel": "Data export available",
+      "description": "Export/download capability exists."
+    },
+    "GDPR-A20-Machine-Readable-Download": {
+      "id": "GDPR-A20-Machine-Readable-Download",
+      "regulationId": "GDPR",
+      "article": "Art. 20",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/20",
+      "shortLabel": "Machine-readable download",
+      "description": "Export is provided in machine-readable format where appropriate."
+    },
+    "GDPR-A20-Portability-Explained": {
+      "id": "GDPR-A20-Portability-Explained",
+      "regulationId": "GDPR",
+      "article": "Art. 20",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/20",
+      "shortLabel": "Portability explained",
+      "description": "Portability meaning/scope is explained."
+    },
+    "GDPR-A21-Objection-Control-Available": {
+      "id": "GDPR-A21-Objection-Control-Available",
+      "regulationId": "GDPR",
+      "article": "Art. 21",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/21",
+      "shortLabel": "Objection control available",
+      "description": "UI provides an objection mechanism where applicable."
+    },
+    "GDPR-A21-Direct-Marketing-Opt-Out": {
+      "id": "GDPR-A21-Direct-Marketing-Opt-Out",
+      "regulationId": "GDPR",
+      "article": "Art. 21",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/21",
+      "shortLabel": "Direct marketing opt-out",
+      "description": "Direct marketing opt-out is provided."
+    },
+    "GDPR-A25-Privacy-Protective-Defaults": {
+      "id": "GDPR-A25-Privacy-Protective-Defaults",
+      "regulationId": "GDPR",
+      "article": "Art. 25",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/25",
+      "shortLabel": "Privacy-protective defaults",
+      "description": "Defaults are privacy-protective by default."
+    },
+    "GDPR-A25-Non-Essential-Processing-Off-by-Default": {
+      "id": "GDPR-A25-Non-Essential-Processing-Off-by-Default",
+      "regulationId": "GDPR",
+      "article": "Art. 25",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/25",
+      "shortLabel": "Non-essential off by default",
+      "description": "Non-essential processing is off by default."
+    },
+    "GDPR-A25-User-Control-Prioritized": {
+      "id": "GDPR-A25-User-Control-Prioritized",
+      "regulationId": "GDPR",
+      "article": "Art. 25",
+      "articleUrl": "https://www.legislation.gov.uk/eur/2016/679/article/25",
+      "shortLabel": "User control prioritized",
+      "description": "UI prioritizes user control in defaults/settings architecture."
+    }
+  }
+}

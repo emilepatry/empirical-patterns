@@ -1,0 +1,10 @@
+{
+  "GDPR": {
+    "id": "GDPR",
+    "name": "General Data Protection Regulation",
+    "shortName": "GDPR",
+    "jurisdiction": "EU/EEA",
+    "url": "https://gdpr-info.eu/",
+    "notes": "Primary regulation for initial launch"
+  }
+}

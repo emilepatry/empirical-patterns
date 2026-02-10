@@ -1,0 +1,578 @@
+{
+  "flowCategories": [
+    {
+      "id": "cat-01",
+      "name": "Getting started and staying signed in",
+      "sortOrder": 1
+    },
+    {
+      "id": "cat-02",
+      "name": "Account and personal settings",
+      "sortOrder": 2
+    },
+    {
+      "id": "cat-03",
+      "name": "Permissions and feature access",
+      "sortOrder": 3
+    },
+    {
+      "id": "cat-04",
+      "name": "Sharing, access control, and external connections",
+      "sortOrder": 4
+    },
+    {
+      "id": "cat-05",
+      "name": "Content and publishing",
+      "sortOrder": 5
+    },
+    {
+      "id": "cat-06",
+      "name": "Communication and social participation",
+      "sortOrder": 6
+    },
+    {
+      "id": "cat-07",
+      "name": "Discovery and history",
+      "sortOrder": 7
+    },
+    {
+      "id": "cat-08",
+      "name": "Device, media, and location-enabled experiences",
+      "sortOrder": 8
+    },
+    {
+      "id": "cat-09",
+      "name": "Commerce and membership",
+      "sortOrder": 9
+    },
+    {
+      "id": "cat-10",
+      "name": "Account lifecycle, transparency, and support",
+      "sortOrder": 10
+    }
+  ],
+  "flows": {
+    "FLOW-01": {
+      "id": "FLOW-01",
+      "categoryId": "cat-01",
+      "name": "Authentication and account access",
+      "definition": "End-to-end sign-in experience including login methods (email/phone/SSO), session handling, and sign-out across devices.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-09",
+          "priority": "High",
+          "notes": "Authentication often includes key transparency links and notices (esp. sign-in data use)."
+        },
+        {
+          "patternId": "PAT-02",
+          "priority": "Med",
+          "notes": "Layered privacy links on sign-in/register screens."
+        }
+      ]
+    },
+    "FLOW-02": {
+      "id": "FLOW-02",
+      "categoryId": "cat-01",
+      "name": "Account security setup",
+      "definition": "Setup and management of security protections tied to identity (e.g., MFA, trusted devices, recovery methods) during or after sign-in.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-08",
+          "priority": "High",
+          "notes": "Security settings benefit from protective defaults/minimization."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Explain security-related data use (devices/sessions)."
+        }
+      ]
+    },
+    "FLOW-03": {
+      "id": "FLOW-03",
+      "categoryId": "cat-01",
+      "name": "Eligibility and verification gates",
+      "definition": "Gated access flows that require eligibility checks or verification (age gates, region gates, identity/role verification) before proceeding.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-01",
+          "priority": "High",
+          "notes": "Verification gates need JIT explanation of why data is required."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "High",
+          "notes": "Identity/purpose/retention disclosures are critical."
+        }
+      ]
+    },
+    "FLOW-04": {
+      "id": "FLOW-04",
+      "categoryId": "cat-02",
+      "name": "Account and personal settings hub",
+      "definition": "The central settings area where users discover, navigate, and manage account-related controls (privacy, security, notifications, preferences).",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-05",
+          "priority": "High",
+          "notes": "Settings hub is the natural home for privacy controls."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Include transparency disclosures and links."
+        }
+      ]
+    },
+    "FLOW-05": {
+      "id": "FLOW-05",
+      "categoryId": "cat-02",
+      "name": "Profile and contact information",
+      "definition": "Create, view, and update profile and contact data (name, email/phone, address, identifiers), including visibility and validation steps.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-08",
+          "priority": "High",
+          "notes": "Minimize profile fields; mark optional vs required."
+        },
+        {
+          "patternId": "PAT-01",
+          "priority": "Med",
+          "notes": "JIT explanation for sensitive fields."
+        }
+      ]
+    },
+    "FLOW-06": {
+      "id": "FLOW-06",
+      "categoryId": "cat-02",
+      "name": "Preferences and personalization",
+      "definition": "Manage preference choices that tailor the experience (content preferences, recommendations inputs, personalization controls) and related explanations.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-08",
+          "priority": "High",
+          "notes": "Privacy-protective defaults for personalization."
+        },
+        {
+          "patternId": "PAT-05",
+          "priority": "Med",
+          "notes": "Preference center patterns appear here."
+        }
+      ]
+    },
+    "FLOW-07": {
+      "id": "FLOW-07",
+      "categoryId": "cat-02",
+      "name": "Notifications and communications preferences",
+      "definition": "Configure email/SMS/push and other communication preferences (categories, frequency, channels), including opt-in/out and unsubscribe routes.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-04",
+          "priority": "High",
+          "notes": "Granular communications choices by type/purpose."
+        },
+        {
+          "patternId": "PAT-06",
+          "priority": "High",
+          "notes": "Withdrawal/change-of-mind (unsubscribe) must be easy."
+        }
+      ]
+    },
+    "FLOW-08": {
+      "id": "FLOW-08",
+      "categoryId": "cat-02",
+      "name": "Privacy preferences hub",
+      "definition": "A dedicated privacy area where users view and manage privacy-related settings (e.g., tracking, consent choices, data use preferences) over time.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-05",
+          "priority": "High",
+          "notes": "Privacy hub / dashboard."
+        },
+        {
+          "patternId": "PAT-06",
+          "priority": "High",
+          "notes": "Persistent withdrawal/change-of-mind controls live here."
+        },
+        {
+          "patternId": "PAT-02",
+          "priority": "Med",
+          "notes": "Layered explanations within hub."
+        }
+      ]
+    },
+    "FLOW-09": {
+      "id": "FLOW-09",
+      "categoryId": "cat-02",
+      "name": "Shared device and multi-profile",
+      "definition": "Experiences where devices/accounts are shared (multiple profiles, household, shared terminals), including switching, separation, and session clearing.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-08",
+          "priority": "High",
+          "notes": "Default protections for shared contexts."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Explain visibility and cross-profile implications."
+        }
+      ]
+    },
+    "FLOW-10": {
+      "id": "FLOW-10",
+      "categoryId": "cat-03",
+      "name": "Permissions management",
+      "definition": "Requesting, explaining, granting/denying, and revisiting permissions (device capabilities and in-app permissions), including “go to settings” paths.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-01",
+          "priority": "High",
+          "notes": "JIT notices on permission grants/feature access."
+        },
+        {
+          "patternId": "PAT-08",
+          "priority": "High",
+          "notes": "Default-off non-essential permissions."
+        }
+      ]
+    },
+    "FLOW-11": {
+      "id": "FLOW-11",
+      "categoryId": "cat-04",
+      "name": "Sharing and access control",
+      "definition": "Share data/content with others and manage access (audience selection, roles/permissions, sharing links), including revoke/unshare and confirmations.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-01",
+          "priority": "High",
+          "notes": "JIT explanation of sharing scope/recipients."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "High",
+          "notes": "Recipient/visibility disclosures."
+        }
+      ]
+    },
+    "FLOW-12": {
+      "id": "FLOW-12",
+      "categoryId": "cat-04",
+      "name": "External connections and authorizations",
+      "definition": "Connect and manage third-party services/integrations (OAuth scopes, authorizations), including review, change permissions, and revoke/disconnect.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-01",
+          "priority": "High",
+          "notes": "JIT explanation of external connections."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "High",
+          "notes": "Disclose recipients, scopes, retention where relevant."
+        }
+      ]
+    },
+    "FLOW-13": {
+      "id": "FLOW-13",
+      "categoryId": "cat-05",
+      "name": "Content publishing and audience",
+      "definition": "Create and publish content with audience/visibility decisions (draft → publish → manage), including distribution options and visibility changes.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-01",
+          "priority": "High",
+          "notes": "Publishing requires JIT visibility notice."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "High",
+          "notes": "Audience/visibility disclosure."
+        }
+      ]
+    },
+    "FLOW-14": {
+      "id": "FLOW-14",
+      "categoryId": "cat-05",
+      "name": "Import and export content",
+      "definition": "Move content/data in or out of the product (imports, exports, transfers), including format choices, destinations, and confirmations.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-07",
+          "priority": "High",
+          "notes": "Export/import often overlaps with rights/portability expectations."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Explain scope, recipients, portability implications."
+        }
+      ]
+    },
+    "FLOW-15": {
+      "id": "FLOW-15",
+      "categoryId": "cat-06",
+      "name": "Messaging and social connections",
+      "definition": "Direct communication and social connection flows (DMs, invites, follows/contacts), including privacy controls around who can contact whom.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-08",
+          "priority": "Med",
+          "notes": "Defaults for who can message/contact."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Explain visibility/sharing in communications."
+        }
+      ]
+    },
+    "FLOW-16": {
+      "id": "FLOW-16",
+      "categoryId": "cat-06",
+      "name": "Groups and communities",
+      "definition": "Join/participate/manage group spaces (membership, roles, posts, moderation surfaces), including visibility of participation and community access boundaries.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-01",
+          "priority": "Med",
+          "notes": "JIT notice for joining groups/visibility."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Transparency around membership visibility."
+        }
+      ]
+    },
+    "FLOW-17": {
+      "id": "FLOW-17",
+      "categoryId": "cat-07",
+      "name": "Search and discovery",
+      "definition": "Find people/content/features (search, browse, recommended discovery), including controls that affect discoverability and exposure.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Explain discovery/search visibility."
+        },
+        {
+          "patternId": "PAT-08",
+          "priority": "Med",
+          "notes": "Defaults for discoverability."
+        }
+      ]
+    },
+    "FLOW-18": {
+      "id": "FLOW-18",
+      "categoryId": "cat-07",
+      "name": "Activity history and clearing",
+      "definition": "Review, manage, and clear activity/history signals (search history, watch/listen history, usage logs), including retention explanations and controls.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-05",
+          "priority": "Med",
+          "notes": "History controls often live in hubs."
+        },
+        {
+          "patternId": "PAT-07",
+          "priority": "Med",
+          "notes": "History export/delete overlaps rights."
+        }
+      ]
+    },
+    "FLOW-19": {
+      "id": "FLOW-19",
+      "categoryId": "cat-08",
+      "name": "Media capture and upload",
+      "definition": "Capture or upload media (camera/mic/photos/files), including previews, metadata handling cues, and post-upload management.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-01",
+          "priority": "High",
+          "notes": "JIT notice on capture/upload."
+        },
+        {
+          "patternId": "PAT-08",
+          "priority": "Med",
+          "notes": "Defaults (e.g., EXIF handling, visibility)."
+        }
+      ]
+    },
+    "FLOW-20": {
+      "id": "FLOW-20",
+      "categoryId": "cat-08",
+      "name": "Location-enabled experiences",
+      "definition": "Location-based journeys (enable location, choose precision, background use cues, location-based features) including ongoing control and explanations.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-01",
+          "priority": "High",
+          "notes": "JIT notice for location capture/use."
+        },
+        {
+          "patternId": "PAT-08",
+          "priority": "High",
+          "notes": "Default-off non-essential location."
+        }
+      ]
+    },
+    "FLOW-21": {
+      "id": "FLOW-21",
+      "categoryId": "cat-09",
+      "name": "Purchase and checkout",
+      "definition": "Transaction flow from selecting an offering through payment authorization and confirmation (including receipts and required disclosures).",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Transparency on billing data use/sharing (processors)."
+        },
+        {
+          "patternId": "PAT-01",
+          "priority": "Med",
+          "notes": "JIT notice when collecting payment details."
+        }
+      ]
+    },
+    "FLOW-22": {
+      "id": "FLOW-22",
+      "categoryId": "cat-09",
+      "name": "Subscriptions and membership",
+      "definition": "Start, manage, change, and cancel recurring plans/memberships, including renewal settings and billing-related communications.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-06",
+          "priority": "Med",
+          "notes": "Easy cancellation/withdrawal analogs for marketing/consent where relevant."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Explain billing/retention and related processing."
+        }
+      ]
+    },
+    "FLOW-23": {
+      "id": "FLOW-23",
+      "categoryId": "cat-09",
+      "name": "Returns and refunds",
+      "definition": "Post-purchase issue resolution (returns, refunds, disputes), including identity/account verification steps and confirmations.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-09",
+          "priority": "Low",
+          "notes": "Usually procedural but may include retention and contact disclosure."
+        }
+      ]
+    },
+    "FLOW-24": {
+      "id": "FLOW-24",
+      "categoryId": "cat-10",
+      "name": "Account activity and security review",
+      "definition": "Review account activity and security-relevant events (sessions/devices, alerts, access logs), and take corrective actions.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-08",
+          "priority": "High",
+          "notes": "Security review benefits from auditability/traceability."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Explain what activity data means."
+        }
+      ]
+    },
+    "FLOW-25": {
+      "id": "FLOW-25",
+      "categoryId": "cat-10",
+      "name": "Data access and review request",
+      "definition": "End-to-end flow to request and/or receive access to personal data (entry → verification if needed → request → delivery/status).",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-07",
+          "priority": "High",
+          "notes": "Data access request flow."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "High",
+          "notes": "Explain scope and processing overview."
+        }
+      ]
+    },
+    "FLOW-26": {
+      "id": "FLOW-26",
+      "categoryId": "cat-10",
+      "name": "Data export and portability request",
+      "definition": "End-to-end flow to request and receive export/portability outputs (format/delivery choices → request → download/receipt).",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-07",
+          "priority": "High",
+          "notes": "Export/portability request flow."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "High",
+          "notes": "Explain format, scope, portability meaning."
+        }
+      ]
+    },
+    "FLOW-27": {
+      "id": "FLOW-27",
+      "categoryId": "cat-10",
+      "name": "Deletion and retention request",
+      "definition": "End-to-end flow to request deletion and understand retention/limitations (scope → consequences → confirm → status/outcome).",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-07",
+          "priority": "High",
+          "notes": "Deletion/retention request flow."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "High",
+          "notes": "Explain deletion scope and consequences."
+        }
+      ]
+    },
+    "FLOW-28": {
+      "id": "FLOW-28",
+      "categoryId": "cat-10",
+      "name": "Account closure (deactivate/delete)",
+      "definition": "Close an account through deactivation or deletion pathways, including consequences, reversibility windows, and confirmation/receipts.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-07",
+          "priority": "High",
+          "notes": "Account closure is rights-adjacent (erasure, retention)."
+        },
+        {
+          "patternId": "PAT-09",
+          "priority": "High",
+          "notes": "Explain consequences and retention."
+        }
+      ]
+    },
+    "FLOW-29": {
+      "id": "FLOW-29",
+      "categoryId": "cat-10",
+      "name": "Support and reporting",
+      "definition": "Get help or report issues (support intake, attachments, identity checks, reporting abuse), including follow-up and status tracking.",
+      "recommendedPatterns": [
+        {
+          "patternId": "PAT-09",
+          "priority": "Med",
+          "notes": "Support/reporting often needs clear disclosures and receipts."
+        },
+        {
+          "patternId": "PAT-07",
+          "priority": "Low",
+          "notes": "Some reporting can resemble rights request intake."
+        }
+      ]
+    }
+  }
+}

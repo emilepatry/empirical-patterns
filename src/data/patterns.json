@@ -1,0 +1,767 @@
+{
+  "PAT-01": {
+    "id": "PAT-01",
+    "name": "Just-in-time privacy notices",
+    "slug": "just-in-time-privacy-notices",
+    "definition": "Contextual disclosures shown at the moment a data practice becomes relevant (e.g., collection, permission request, sharing) to support informed decisions without forcing users to leave the flow.",
+    "definitionLong": "Contextual disclosures shown at the moment a data practice becomes relevant to support informed decisions without leaving the flow.",
+    "useCases": [
+      "Permission prompts (camera/location)",
+      "Before sharing/exporting",
+      "At sensitive-field collection"
+    ],
+    "designGuidance": [
+      "Place notice at decision-time",
+      "Keep it brief; link to deeper details",
+      "Describe purpose + key consequence"
+    ],
+    "pitfalls": [
+      "Showing too early/too late",
+      "Vague purpose language",
+      "Notice without any actionable control"
+    ],
+    "evaluativeQuestions": [
+      "Is the notice shown at the moment of collection/sharing?",
+      "Does it state purpose in user language?",
+      "Is a path to more detail available?"
+    ],
+    "heuristicsSupported": [
+      "H-01",
+      "H-02",
+      "H-06",
+      "H-08"
+    ],
+    "evidenceIds": [
+      "E-01",
+      "E-06"
+    ],
+    "exampleEntryNotes": [
+      "Attach the exact screen where the data action occurs; include the surrounding UI context."
+    ],
+    "typicalProperties": [
+      {
+        "propertyId": "PROP-05",
+        "strength": "Primary",
+        "notes": "JIT is fundamentally about decision-time timing."
+      },
+      {
+        "propertyId": "PROP-04",
+        "strength": "Primary",
+        "notes": "Must be clear/plain language."
+      },
+      {
+        "propertyId": "PROP-06",
+        "strength": "Secondary",
+        "notes": "Link to hub/details for revisiting."
+      }
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A13-Data-Use-Explained-at-Collection",
+        "strength": "Primary",
+        "notes": "JIT supports explanation at collection."
+      },
+      {
+        "expectationId": "GDPR-A13-Purpose-Explained-at-Collection",
+        "strength": "Primary",
+        "notes": "Purpose at decision time."
+      },
+      {
+        "expectationId": "GDPR-A5-Data-Use-Visible-at-Collection",
+        "strength": "Primary",
+        "notes": "Transparency at the moment, not only policy."
+      },
+      {
+        "expectationId": "GDPR-A12-Plain-Language-Notice",
+        "strength": "Secondary",
+        "notes": "JIT must be understandable."
+      }
+    ]
+  },
+  "PAT-02": {
+    "id": "PAT-02",
+    "name": "Layered privacy notices",
+    "slug": "layered-privacy-notices",
+    "definition": "A short, scannable notice with progressive disclosure to deeper detail (“learn more”), enabling transparency while keeping the UI usable and readable.",
+    "definitionLong": "A short, scannable notice with progressive disclosure to deeper detail, balancing transparency and usability.",
+    "useCases": [
+      "Sign-up/onboarding privacy summary",
+      "Privacy hub overview",
+      "Cookie notice 'learn more'"
+    ],
+    "designGuidance": [
+      "Use summary-first structure",
+      "Ensure the deeper layer is findable and complete",
+      "Keep headings scannable"
+    ],
+    "pitfalls": [
+      "Burying essential info only in deep layers",
+      "Overlong summaries",
+      "Inconsistent terminology across layers"
+    ],
+    "evaluativeQuestions": [
+      "Can users get the essentials quickly?",
+      "Is deeper detail one click away and readable?",
+      "Is the structure consistent across contexts?"
+    ],
+    "heuristicsSupported": [
+      "H-06",
+      "H-08",
+      "H-04"
+    ],
+    "evidenceIds": [
+      "E-01",
+      "E-06"
+    ],
+    "exampleEntryNotes": [
+      "Capture both the summary and the expanded layer; link them as assets."
+    ],
+    "typicalProperties": [
+      {
+        "propertyId": "PROP-04",
+        "strength": "Primary",
+        "notes": "Layering depends on clarity and scannability."
+      },
+      {
+        "propertyId": "PROP-06",
+        "strength": "Primary",
+        "notes": "Users must be able to find deeper layers again."
+      },
+      {
+        "propertyId": "PROP-05",
+        "strength": "Secondary",
+        "notes": "Layered detail should appear where relevant."
+      }
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A12-Readable-Formatting",
+        "strength": "Primary",
+        "notes": "Layering depends on readable structure."
+      },
+      {
+        "expectationId": "GDPR-A12-Accessible-Notice-Presentation",
+        "strength": "Primary",
+        "notes": "Layered notice must be accessible."
+      },
+      {
+        "expectationId": "GDPR-A13-Rights-Explained-in-UI",
+        "strength": "Secondary",
+        "notes": "Rights often linked in deeper layers."
+      }
+    ]
+  },
+  "PAT-03": {
+    "id": "PAT-03",
+    "name": "Consent choice interface (banner/prompt)",
+    "slug": "consent-choice-interface",
+    "definition": "The interface that requests permission for optional processing (e.g., tracking, marketing, personalization), presenting choices clearly so consent (when used) can be freely given, informed, and unambiguous.",
+    "definitionLong": "The interface that requests permission for optional processing, presenting choices so consent can be freely given, informed, and unambiguous (when consent is the basis).",
+    "useCases": [
+      "Cookie banner",
+      "Marketing opt-in",
+      "Personalization/ad tracking prompt"
+    ],
+    "designGuidance": [
+      "Offer a clear refuse option",
+      "Avoid manipulative emphasis",
+      "Explain categories/purposes at decision time"
+    ],
+    "pitfalls": [
+      "Reject hidden behind extra steps",
+      "Preselected toggles",
+      "Ambiguous button labels"
+    ],
+    "evaluativeQuestions": [
+      "Is refusal as prominent as acceptance?",
+      "Are non-essential defaults off?",
+      "Are purposes explained in plain language?"
+    ],
+    "heuristicsSupported": [
+      "H-03",
+      "H-04",
+      "H-08",
+      "H-05"
+    ],
+    "evidenceIds": [
+      "E-02",
+      "E-04",
+      "E-07",
+      "E-08",
+      "E-09",
+      "E-10"
+    ],
+    "exampleEntryNotes": [
+      "Include first-layer banner/prompt plus the next step (preferences) if present."
+    ],
+    "typicalProperties": [
+      {
+        "propertyId": "PROP-01",
+        "strength": "Primary",
+        "notes": "Choice symmetry is central to valid consent UX."
+      },
+      {
+        "propertyId": "PROP-02",
+        "strength": "Primary",
+        "notes": "Reject/accept friction symmetry is core."
+      },
+      {
+        "propertyId": "PROP-03",
+        "strength": "Primary",
+        "notes": "No preselection/affirmative action."
+      },
+      {
+        "propertyId": "PROP-04",
+        "strength": "Secondary",
+        "notes": "Plain-language consent copy."
+      }
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A7-Equal-Prominence-Accept-Reject",
+        "strength": "Primary",
+        "notes": "Consent interface symmetry."
+      },
+      {
+        "expectationId": "GDPR-A7-No-Preselected-Consent",
+        "strength": "Primary",
+        "notes": "No pre-checked boxes."
+      },
+      {
+        "expectationId": "GDPR-A7-Explicit-Affirmative-Action",
+        "strength": "Primary",
+        "notes": "Affirmative action to consent."
+      },
+      {
+        "expectationId": "GDPR-A7-Clear-Distinguishable-Consent",
+        "strength": "Primary",
+        "notes": "Consent separated/distinct."
+      },
+      {
+        "expectationId": "GDPR-A7-Consent-Separate-from-Terms",
+        "strength": "Secondary",
+        "notes": "Avoid bundling with T&Cs."
+      },
+      {
+        "expectationId": "GDPR-A7-Plain-Language-Consent-Copy",
+        "strength": "Secondary",
+        "notes": "Explain in plain language."
+      }
+    ]
+  },
+  "PAT-04": {
+    "id": "PAT-04",
+    "name": "Granular consent controls by purpose/category",
+    "slug": "granular-consent-controls",
+    "definition": "Separate controls for distinct purposes or categories of processing rather than bundled consent, enabling specificity and reducing over-collection.",
+    "definitionLong": "Separate controls for distinct purposes/categories rather than bundled consent, enabling specificity and reducing over-collection.",
+    "useCases": [
+      "Cookie categories",
+      "Email types (product vs marketing)",
+      "Separate personalization purposes"
+    ],
+    "designGuidance": [
+      "Group by meaningful purposes",
+      "Avoid ‘all-or-nothing’ where not necessary",
+      "Explain purpose near each control"
+    ],
+    "pitfalls": [
+      "Over-fragmentation into confusing micro-toggles",
+      "Bundling unrelated purposes",
+      "Missing descriptions per toggle"
+    ],
+    "evaluativeQuestions": [
+      "Can users choose by purpose/category?",
+      "Are purposes separable and understandable?",
+      "Do toggles map to meaningful outcomes?"
+    ],
+    "heuristicsSupported": [
+      "H-06",
+      "H-02",
+      "H-04"
+    ],
+    "evidenceIds": [
+      "E-02",
+      "E-07",
+      "E-08"
+    ],
+    "exampleEntryNotes": [
+      "Provide the control list + the effect (what changes after save)."
+    ],
+    "typicalProperties": [
+      {
+        "propertyId": "PROP-07",
+        "strength": "Primary",
+        "notes": "Granularity is purpose separation."
+      },
+      {
+        "propertyId": "PROP-04",
+        "strength": "Secondary",
+        "notes": "Each purpose must be understandable."
+      }
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A7-Granular-Consent-Options",
+        "strength": "Primary",
+        "notes": "Granularity requirement."
+      },
+      {
+        "expectationId": "GDPR-A5-Purpose-Separated-Controls",
+        "strength": "Primary",
+        "notes": "Controls separated by purpose."
+      },
+      {
+        "expectationId": "GDPR-A5-Purpose-Specific-Consent-Options",
+        "strength": "Secondary",
+        "notes": "Purpose-specific options."
+      },
+      {
+        "expectationId": "GDPR-A5-Purpose-Explained-in-Context",
+        "strength": "Secondary",
+        "notes": "Explain purpose near toggle."
+      },
+      {
+        "expectationId": "GDPR-A6-Processing-Basis-Explained",
+        "strength": "Secondary",
+        "notes": "Often communicated per purpose/category."
+      }
+    ]
+  },
+  "PAT-05": {
+    "id": "PAT-05",
+    "name": "Preference center / privacy dashboard",
+    "slug": "preference-center-privacy-dashboard",
+    "definition": "A centralized place to review and adjust privacy-related choices over time (e.g., tracking, communications, personalization, sharing), supporting persistent control and findability.",
+    "definitionLong": "Central place to review and adjust privacy-related choices over time; supports persistent control and findability.",
+    "useCases": [
+      "Privacy hub in settings",
+      "Ad preferences",
+      "Communication preferences overview"
+    ],
+    "designGuidance": [
+      "Provide clear categories + search/findability cues",
+      "Show current state and consequences",
+      "Link from notices to the hub"
+    ],
+    "pitfalls": [
+      "Scattered controls across many screens",
+      "No explanation of effects",
+      "Hard-to-find entry point"
+    ],
+    "evaluativeQuestions": [
+      "Is there a predictable place to manage choices?",
+      "Can users understand current state?",
+      "Can users get here from related notices?"
+    ],
+    "heuristicsSupported": [
+      "H-06",
+      "H-01",
+      "H-04"
+    ],
+    "evidenceIds": [
+      "E-01",
+      "E-04",
+      "E-03"
+    ],
+    "exampleEntryNotes": [
+      "Capture navigation path (settings IA) + the hub screen."
+    ],
+    "typicalProperties": [
+      {
+        "propertyId": "PROP-06",
+        "strength": "Primary",
+        "notes": "Preference centers are about persistent access."
+      },
+      {
+        "propertyId": "PROP-04",
+        "strength": "Secondary",
+        "notes": "Users must understand options and outcomes."
+      },
+      {
+        "propertyId": "PROP-08",
+        "strength": "Secondary",
+        "notes": "Reviewability (receipts/logs) often belongs here."
+      }
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A12-Accessible-Notice-Presentation",
+        "strength": "Secondary",
+        "notes": "Hub must be accessible/findable."
+      },
+      {
+        "expectationId": "GDPR-A13-Rights-Explained-in-UI",
+        "strength": "Secondary",
+        "notes": "Hub commonly explains rights."
+      },
+      {
+        "expectationId": "GDPR-A7-Persistent-Consent-Withdrawal-Control",
+        "strength": "Primary",
+        "notes": "Withdrawal control often resides here."
+      }
+    ]
+  },
+  "PAT-06": {
+    "id": "PAT-06",
+    "name": "Consent withdrawal & change-of-mind controls",
+    "slug": "consent-withdrawal-change-of-mind",
+    "definition": "Controls that let users withdraw consent or change privacy choices easily after the initial decision, including persistent entry points and clear outcomes.",
+    "definitionLong": "Controls to withdraw consent/change choices easily after the initial decision, including persistent entry points and clear outcomes.",
+    "useCases": [
+      "Unsubscribe/opt-out",
+      "Disable tracking after opt-in",
+      "Revoke a permission"
+    ],
+    "designGuidance": [
+      "Make withdrawal as easy as giving consent",
+      "Provide immediate confirmation",
+      "Avoid punitive friction"
+    ],
+    "pitfalls": [
+      "Withdrawal requires contacting support",
+      "Hidden settings",
+      "Re-prompting or guilt/shame messaging"
+    ],
+    "evaluativeQuestions": [
+      "How many steps to withdraw vs consent?",
+      "Is the control persistent and findable?",
+      "Is the effect immediate and clear?"
+    ],
+    "heuristicsSupported": [
+      "H-03",
+      "H-01",
+      "H-05"
+    ],
+    "evidenceIds": [
+      "E-02",
+      "E-04"
+    ],
+    "exampleEntryNotes": [
+      "Capture before/after states and any confirmation messaging."
+    ],
+    "typicalProperties": [
+      {
+        "propertyId": "PROP-02",
+        "strength": "Primary",
+        "notes": "Withdrawal should be as easy as consent."
+      },
+      {
+        "propertyId": "PROP-06",
+        "strength": "Primary",
+        "notes": "Persistent access to change-of-mind."
+      },
+      {
+        "propertyId": "PROP-01",
+        "strength": "Secondary",
+        "notes": "Don’t visually de-emphasize withdrawal."
+      }
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A7-Persistent-Consent-Withdrawal-Control",
+        "strength": "Primary",
+        "notes": "Persistent withdrawal control."
+      },
+      {
+        "expectationId": "GDPR-A7-Withdrawal-As-Easy-As-Consent",
+        "strength": "Primary",
+        "notes": "Equal ease."
+      },
+      {
+        "expectationId": "GDPR-A7-Withdrawal-Always-Accessible",
+        "strength": "Primary",
+        "notes": "Always accessible."
+      },
+      {
+        "expectationId": "GDPR-A21-Direct-Marketing-Opt-Out",
+        "strength": "Secondary",
+        "notes": "Often implemented alongside withdrawal."
+      }
+    ]
+  },
+  "PAT-07": {
+    "id": "PAT-07",
+    "name": "Data subject rights action flows",
+    "slug": "data-subject-rights-action-flows",
+    "definition": "End-to-end flows that enable people to exercise data rights (e.g., access, export/portability, deletion/retention), including clear entry points, status, and outcomes.",
+    "definitionLong": "End-to-end flows enabling rights exercise (access/export/delete), with clear entry points, status, and outcomes.",
+    "useCases": [
+      "Export my data",
+      "Delete account/data request",
+      "View data held about me"
+    ],
+    "designGuidance": [
+      "Provide a clear entry point",
+      "Explain scope and consequences",
+      "Show request status and confirmation"
+    ],
+    "pitfalls": [
+      "Rights buried in policy only",
+      "Unclear scope of deletion/export",
+      "No status/receipt for requests"
+    ],
+    "evaluativeQuestions": [
+      "Is the entry point discoverable?",
+      "Is scope explained (what will be included/removed)?",
+      "Is there a request receipt/status?"
+    ],
+    "heuristicsSupported": [
+      "H-01",
+      "H-03",
+      "H-06",
+      "H-04"
+    ],
+    "evidenceIds": [
+      "E-01"
+    ],
+    "exampleEntryNotes": [
+      "Capture entry point, request form, confirmation, and status screen if any."
+    ],
+    "typicalProperties": [
+      {
+        "propertyId": "PROP-06",
+        "strength": "Primary",
+        "notes": "Rights flows must be findable and accessible."
+      },
+      {
+        "propertyId": "PROP-04",
+        "strength": "Secondary",
+        "notes": "Scope/consequences must be explained plainly."
+      },
+      {
+        "propertyId": "PROP-08",
+        "strength": "Primary",
+        "notes": "Receipts/status tracking are key."
+      }
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A15-Data-Access-Entry-Point",
+        "strength": "Primary",
+        "notes": "Entry point for access."
+      },
+      {
+        "expectationId": "GDPR-A15-View-Personal-Data-UI",
+        "strength": "Primary",
+        "notes": "Viewing data."
+      },
+      {
+        "expectationId": "GDPR-A15-Processing-Overview-Visible",
+        "strength": "Secondary",
+        "notes": "Processing overview."
+      },
+      {
+        "expectationId": "GDPR-A20-Data-Export-Available",
+        "strength": "Primary",
+        "notes": "Export availability."
+      },
+      {
+        "expectationId": "GDPR-A20-Machine-Readable-Download",
+        "strength": "Secondary",
+        "notes": "Format expectations."
+      },
+      {
+        "expectationId": "GDPR-A17-Account-Deletion-Path-Visible",
+        "strength": "Primary",
+        "notes": "Deletion path."
+      },
+      {
+        "expectationId": "GDPR-A17-Deletion-Scope-Explained",
+        "strength": "Primary",
+        "notes": "Scope explained."
+      },
+      {
+        "expectationId": "GDPR-A18-Processing-Restriction-Option",
+        "strength": "Secondary",
+        "notes": "Some rights flows include restriction."
+      },
+      {
+        "expectationId": "GDPR-A12-Accessible-Notice-Presentation",
+        "strength": "Secondary",
+        "notes": "Rights UX must be accessible."
+      }
+    ]
+  },
+  "PAT-08": {
+    "id": "PAT-08",
+    "name": "Privacy-protective defaults & minimization UI",
+    "slug": "privacy-protective-defaults-minimization",
+    "definition": "Defaults and collection design that minimize exposure (e.g., non-essential off by default, optional fields clearly marked), requiring affirmative action for non-essential processing.",
+    "definitionLong": "Defaults and collection design that minimize exposure; requires affirmative action for non-essential processing and clearly marks optional data.",
+    "useCases": [
+      "Optional profile fields",
+      "Default-off tracking/personalization",
+      "Permission gating with alternatives"
+    ],
+    "designGuidance": [
+      "Default non-essential off",
+      "Mark optional vs required fields",
+      "Collect minimum needed for task"
+    ],
+    "pitfalls": [
+      "Default-on optional collection",
+      "Forcing unnecessary fields",
+      "No alternative path without data"
+    ],
+    "evaluativeQuestions": [
+      "Are optional items clearly marked?",
+      "Are non-essential settings off by default?",
+      "Is the task possible without unnecessary data?"
+    ],
+    "heuristicsSupported": [
+      "H-05",
+      "H-08",
+      "H-03"
+    ],
+    "evidenceIds": [
+      "E-03",
+      "E-02"
+    ],
+    "exampleEntryNotes": [
+      "Capture the default state first; include any ‘why we need this’ microcopy."
+    ],
+    "typicalProperties": [
+      {
+        "propertyId": "PROP-03",
+        "strength": "Primary",
+        "notes": "Default-off and affirmative action."
+      },
+      {
+        "propertyId": "PROP-04",
+        "strength": "Secondary",
+        "notes": "Explain what’s optional and why."
+      },
+      {
+        "propertyId": "PROP-05",
+        "strength": "Secondary",
+        "notes": "Show minimization cues at collection time."
+      }
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A25-Privacy-Protective-Defaults",
+        "strength": "Primary",
+        "notes": "Default privacy protection."
+      },
+      {
+        "expectationId": "GDPR-A25-Non-Essential-Processing-Off-by-Default",
+        "strength": "Primary",
+        "notes": "Non-essential off."
+      },
+      {
+        "expectationId": "GDPR-A7-No-Preselected-Consent",
+        "strength": "Primary",
+        "notes": "No default consent."
+      },
+      {
+        "expectationId": "GDPR-A5-Optional-Data-Clearly-Marked",
+        "strength": "Secondary",
+        "notes": "Optional clearly marked."
+      },
+      {
+        "expectationId": "GDPR-A5-Non-Essential-Fields-Distinguished",
+        "strength": "Secondary",
+        "notes": "Distinguish non-essential fields."
+      }
+    ]
+  },
+  "PAT-09": {
+    "id": "PAT-09",
+    "name": "Transparency content disclosures",
+    "slug": "transparency-content-disclosures",
+    "definition": "Structured disclosure of key information (e.g., controller/actor, purpose, recipients, retention, rights) presented in UI where it is needed to understand data use.",
+    "definitionLong": "Structured disclosure of key information (actor/controller, purpose, recipients, retention, rights) presented where needed to understand data use.",
+    "useCases": [
+      "At collection points",
+      "In privacy hub",
+      "In sharing/export flows"
+    ],
+    "designGuidance": [
+      "Use clear headings for disclosures",
+      "Place near relevant action",
+      "Provide link to complete details"
+    ],
+    "pitfalls": [
+      "Controller/purpose hidden or unclear",
+      "Retention omitted",
+      "Rights info only in long policy"
+    ],
+    "evaluativeQuestions": [
+      "Are key disclosures present where the data is collected/used?",
+      "Are recipients/retention/rights accessible?",
+      "Is language understandable?"
+    ],
+    "heuristicsSupported": [
+      "H-02",
+      "H-06",
+      "H-08"
+    ],
+    "evidenceIds": [
+      "E-01",
+      "E-06"
+    ],
+    "exampleEntryNotes": [
+      "Include the disclosure content and where it appears in the flow."
+    ],
+    "typicalProperties": [
+      {
+        "propertyId": "PROP-04",
+        "strength": "Primary",
+        "notes": "Transparency hinges on clarity."
+      },
+      {
+        "propertyId": "PROP-05",
+        "strength": "Primary",
+        "notes": "Must appear at the relevant moment/area."
+      },
+      {
+        "propertyId": "PROP-06",
+        "strength": "Secondary",
+        "notes": "Users should be able to revisit disclosures."
+      }
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A13-Data-Controller-Identified",
+        "strength": "Primary",
+        "notes": "Controller disclosure."
+      },
+      {
+        "expectationId": "GDPR-A13-Recipient-Disclosure",
+        "strength": "Primary",
+        "notes": "Recipient disclosure."
+      },
+      {
+        "expectationId": "GDPR-A13-Retention-Info-Provided",
+        "strength": "Primary",
+        "notes": "Retention disclosure."
+      },
+      {
+        "expectationId": "GDPR-A13-Rights-Explained-in-UI",
+        "strength": "Primary",
+        "notes": "Rights explanation."
+      },
+      {
+        "expectationId": "GDPR-A12-Plain-Language-Notice",
+        "strength": "Secondary",
+        "notes": "Plain language."
+      },
+      {
+        "expectationId": "GDPR-A12-Readable-Formatting",
+        "strength": "Secondary",
+        "notes": "Readable formatting."
+      },
+      {
+        "expectationId": "GDPR-A14-Third-Party-Data-Source-Disclosed",
+        "strength": "Secondary",
+        "notes": "When indirect collection is relevant."
+      },
+      {
+        "expectationId": "GDPR-A14-Indirect-Collection-Explained",
+        "strength": "Secondary",
+        "notes": "When indirect collection applies."
+      }
+    ]
+  }
+}

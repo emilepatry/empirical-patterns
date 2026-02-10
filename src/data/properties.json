@@ -1,0 +1,441 @@
+{
+  "PROP-01": {
+    "id": "PROP-01",
+    "name": "Symmetry / equal prominence of choices",
+    "slug": "symmetry-equal-prominence",
+    "definition": "Privacy-protective and privacy-invasive choices are presented with comparable visual weight and clarity so users are not steered by interface emphasis.",
+    "howToSpot": "Accept/Reject (or equivalent) appear at the same level; similar size/contrast; no “hidden reject” behind extra clicks.",
+    "definitionLong": "Privacy-protective and privacy-invasive choices are presented with comparable visual weight so users are not steered by emphasis.",
+    "howToSpotDetailed": [
+      "Accept/Reject same level and prominence",
+      "No hidden reject behind extra clicks"
+    ],
+    "designMoves": [
+      "Place accept and reject side-by-side",
+      "Match button size/contrast",
+      "Use neutral labels"
+    ],
+    "pitfalls": [
+      "Reject in secondary screen",
+      "Reject shown as text link only"
+    ],
+    "evaluativeQuestions": [
+      "Is refusal as visible as acceptance?",
+      "Do labels make consequences clear?"
+    ],
+    "heuristicsSupported": [
+      "H-04",
+      "H-08"
+    ],
+    "evidenceIds": [
+      "E-02",
+      "E-04",
+      "E-07",
+      "E-09"
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A7-Equal-Prominence-Accept-Reject",
+        "strength": "Primary",
+        "notes": "Visual symmetry."
+      },
+      {
+        "expectationId": "GDPR-A7-Clear-Distinguishable-Consent",
+        "strength": "Secondary",
+        "notes": "Clear choice presentation supports distinguishability."
+      },
+      {
+        "expectationId": "GDPR-A12-Readable-Formatting",
+        "strength": "Secondary",
+        "notes": "Formatting contributes to prominence."
+      }
+    ]
+  },
+  "PROP-02": {
+    "id": "PROP-02",
+    "name": "Equal friction",
+    "slug": "equal-friction",
+    "definition": "The privacy-protective path is not harder than the less protective path in steps, time, or effort.",
+    "howToSpot": "Reject/disable is as few steps as accept/enable; withdrawal not harder than consent; no forced scrolling or repeated prompts to refuse.",
+    "definitionLong": "The privacy-protective path is not harder than the less protective path in steps, time, or effort.",
+    "howToSpotDetailed": [
+      "Reject requires ≤ steps vs accept",
+      "Withdrawal requires ≤ steps vs consent"
+    ],
+    "designMoves": [
+      "One-click reject (when applicable)",
+      "Don’t require account creation to opt out",
+      "Provide direct toggles"
+    ],
+    "pitfalls": [
+      "Multiple screens to refuse",
+      "Forced scrolling to reject"
+    ],
+    "evaluativeQuestions": [
+      "Count steps accept vs reject",
+      "Count steps consent vs withdraw"
+    ],
+    "heuristicsSupported": [
+      "H-03",
+      "H-05"
+    ],
+    "evidenceIds": [
+      "E-02",
+      "E-04",
+      "E-08",
+      "E-09"
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A7-Withdrawal-As-Easy-As-Consent",
+        "strength": "Primary",
+        "notes": "Equal ease."
+      },
+      {
+        "expectationId": "GDPR-A7-Equal-Prominence-Accept-Reject",
+        "strength": "Secondary",
+        "notes": "Often paired with “reject not harder”."
+      },
+      {
+        "expectationId": "GDPR-A12-Accessible-Notice-Presentation",
+        "strength": "Secondary",
+        "notes": "Ease/accessibility considerations."
+      }
+    ]
+  },
+  "PROP-03": {
+    "id": "PROP-03",
+    "name": "No preselection / affirmative action",
+    "slug": "no-preselection-affirmative-action",
+    "definition": "Non-essential processing is not enabled by default; users take a clear affirmative action to enable it.",
+    "howToSpot": "Toggles default off for non-essential; no pre-ticked boxes; explicit “Allow” action required to turn on optional processing.",
+    "definitionLong": "Non-essential processing is not enabled by default; users take an explicit affirmative action to enable it.",
+    "howToSpotDetailed": [
+      "No pre-ticked boxes",
+      "Non-essential toggles default off"
+    ],
+    "designMoves": [
+      "Default off; require opt-in",
+      "Use clear on/off labels by purpose"
+    ],
+    "pitfalls": [
+      "Pre-checked boxes",
+      "Default-on personalization/tracking"
+    ],
+    "evaluativeQuestions": [
+      "Are non-essential defaults off?",
+      "Is consent unambiguous?"
+    ],
+    "heuristicsSupported": [
+      "H-05",
+      "H-03"
+    ],
+    "evidenceIds": [
+      "E-02",
+      "E-03"
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A7-No-Preselected-Consent",
+        "strength": "Primary",
+        "notes": "No preselected consent."
+      },
+      {
+        "expectationId": "GDPR-A7-Explicit-Affirmative-Action",
+        "strength": "Primary",
+        "notes": "Affirmative action."
+      },
+      {
+        "expectationId": "GDPR-A25-Privacy-Protective-Defaults",
+        "strength": "Secondary",
+        "notes": "Default theme."
+      },
+      {
+        "expectationId": "GDPR-A25-Non-Essential-Processing-Off-by-Default",
+        "strength": "Secondary",
+        "notes": "Off-by-default alignment."
+      }
+    ]
+  },
+  "PROP-04": {
+    "id": "PROP-04",
+    "name": "Clarity & plain language",
+    "slug": "clarity-plain-language",
+    "definition": "Information and choices are explained in clear, readable language aligned with the user’s mental model.",
+    "howToSpot": "Short sentences; concrete purposes (“send order updates”); avoids legalese; explains consequences of each option.",
+    "definitionLong": "Information and choices are explained in clear language aligned with user understanding.",
+    "howToSpotDetailed": [
+      "Short purpose statements",
+      "Concrete examples of use",
+      "Avoid legalese"
+    ],
+    "designMoves": [
+      "Rewrite purposes as user benefits + boundaries",
+      "Use headings and bullet lists"
+    ],
+    "pitfalls": [
+      "Vague purposes (e.g., 'improve experience')",
+      "Dense paragraphs"
+    ],
+    "evaluativeQuestions": [
+      "Can a user restate what will happen?",
+      "Are purposes specific and understandable?"
+    ],
+    "heuristicsSupported": [
+      "H-02",
+      "H-08"
+    ],
+    "evidenceIds": [
+      "E-01",
+      "E-06"
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A12-Plain-Language-Notice",
+        "strength": "Primary",
+        "notes": "Plain language."
+      },
+      {
+        "expectationId": "GDPR-A7-Plain-Language-Consent-Copy",
+        "strength": "Primary",
+        "notes": "Consent copy clarity."
+      },
+      {
+        "expectationId": "GDPR-A13-Purpose-Explained-at-Collection",
+        "strength": "Secondary",
+        "notes": "Purpose explanation quality."
+      },
+      {
+        "expectationId": "GDPR-A14-Indirect-Collection-Explained",
+        "strength": "Secondary",
+        "notes": "Clarity for indirect collection explanation."
+      }
+    ]
+  },
+  "PROP-05": {
+    "id": "PROP-05",
+    "name": "Timing relevance (decision-time)",
+    "slug": "timing-relevance",
+    "definition": "Information and controls appear when the user needs them to make a decision, not only buried in policies.",
+    "howToSpot": "Disclosures located at collection/sharing/permission moments; controls available at point of action (“make public,” “connect”).",
+    "definitionLong": "Information/controls appear when users need them to decide, not only buried in policies/settings.",
+    "howToSpotDetailed": [
+      "Notice at collection/sharing moment",
+      "Controls at point of action"
+    ],
+    "designMoves": [
+      "Inline notice near fields",
+      "JIT notice on first use of capability"
+    ],
+    "pitfalls": [
+      "Policy-only transparency",
+      "Late disclosure after action"
+    ],
+    "evaluativeQuestions": [
+      "Is the info present at decision time?",
+      "Is the control available when needed?"
+    ],
+    "heuristicsSupported": [
+      "H-01",
+      "H-06"
+    ],
+    "evidenceIds": [
+      "E-01",
+      "E-06",
+      "E-10"
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A13-Data-Use-Explained-at-Collection",
+        "strength": "Primary",
+        "notes": "Decision-time explanation."
+      },
+      {
+        "expectationId": "GDPR-A13-Purpose-Explained-at-Collection",
+        "strength": "Primary",
+        "notes": "Purpose at collection."
+      },
+      {
+        "expectationId": "GDPR-A5-Data-Use-Visible-at-Collection",
+        "strength": "Primary",
+        "notes": "Visibility at collection."
+      },
+      {
+        "expectationId": "GDPR-A12-Accessible-Notice-Presentation",
+        "strength": "Secondary",
+        "notes": "Timing often depends on accessibility/presentation."
+      }
+    ]
+  },
+  "PROP-06": {
+    "id": "PROP-06",
+    "name": "Findability & persistent access",
+    "slug": "findability-persistent-access",
+    "definition": "Users can reliably find and revisit privacy-related controls and information later.",
+    "howToSpot": "Consistent location (settings/privacy hub); searchable settings; persistent entry points; “Manage” links from notices.",
+    "definitionLong": "Users can reliably find and revisit privacy controls later through consistent navigation/entry points.",
+    "howToSpotDetailed": [
+      "Privacy hub in predictable location",
+      "Links from notices to settings"
+    ],
+    "designMoves": [
+      "Add Privacy entry in settings",
+      "Provide search within settings",
+      "Add manage links on banners"
+    ],
+    "pitfalls": [
+      "Controls scattered across app",
+      "No persistent entry point"
+    ],
+    "evaluativeQuestions": [
+      "Can users find the control again later?",
+      "Is there a stable hub?"
+    ],
+    "heuristicsSupported": [
+      "H-06",
+      "H-04"
+    ],
+    "evidenceIds": [
+      "E-01",
+      "E-04",
+      "E-03"
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A7-Persistent-Consent-Withdrawal-Control",
+        "strength": "Primary",
+        "notes": "Persistent access."
+      },
+      {
+        "expectationId": "GDPR-A7-Withdrawal-Always-Accessible",
+        "strength": "Primary",
+        "notes": "Always accessible."
+      },
+      {
+        "expectationId": "GDPR-A13-Rights-Explained-in-UI",
+        "strength": "Secondary",
+        "notes": "Findability for rights info."
+      },
+      {
+        "expectationId": "GDPR-A12-Accessible-Notice-Presentation",
+        "strength": "Secondary",
+        "notes": "Access/presentation."
+      }
+    ]
+  },
+  "PROP-07": {
+    "id": "PROP-07",
+    "name": "Purpose separation (no bundling)",
+    "slug": "purpose-separation",
+    "definition": "Distinct purposes are separated so users can consent/control them independently without forced bundling.",
+    "howToSpot": "Separate toggles per purpose; no “all-or-nothing” for unrelated purposes; scopes grouped by meaning with independent control.",
+    "definitionLong": "Distinct purposes are separable so users can consent/control them independently (no bundling).",
+    "howToSpotDetailed": [
+      "Separate toggles per purpose/category",
+      "No all-or-nothing for unrelated purposes"
+    ],
+    "designMoves": [
+      "Group by purpose category",
+      "Provide granular toggles + descriptions"
+    ],
+    "pitfalls": [
+      "Bundled consent for unrelated purposes",
+      "Overlapping unclear categories"
+    ],
+    "evaluativeQuestions": [
+      "Can users allow one purpose but refuse another?",
+      "Are purposes meaningfully distinct?"
+    ],
+    "heuristicsSupported": [
+      "H-04",
+      "H-06"
+    ],
+    "evidenceIds": [
+      "E-02",
+      "E-07",
+      "E-08"
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A7-Granular-Consent-Options",
+        "strength": "Primary",
+        "notes": "Granularity."
+      },
+      {
+        "expectationId": "GDPR-A5-Purpose-Separated-Controls",
+        "strength": "Primary",
+        "notes": "Purpose separation."
+      },
+      {
+        "expectationId": "GDPR-A5-Purpose-Specific-Consent-Options",
+        "strength": "Secondary",
+        "notes": "Purpose-specific options."
+      },
+      {
+        "expectationId": "GDPR-A5-Purpose-Explained-in-Context",
+        "strength": "Secondary",
+        "notes": "Explanations near controls."
+      },
+      {
+        "expectationId": "GDPR-A6-Processing-Basis-Explained",
+        "strength": "Secondary",
+        "notes": "Often communicated per purpose."
+      }
+    ]
+  },
+  "PROP-08": {
+    "id": "PROP-08",
+    "name": "Auditability & traceability",
+    "slug": "auditability-traceability",
+    "definition": "The interface provides understandable records or confirmations of privacy-relevant actions and access, supporting review and accountability.",
+    "howToSpot": "Access/activity logs, device/session lists, “you changed X” receipts, request status tracking (export/delete), integration access history.",
+    "definitionLong": "Interface provides understandable records/confirmations of privacy-relevant actions and access for review and accountability.",
+    "howToSpotDetailed": [
+      "Access logs or session/device list",
+      "Receipts for preference changes or requests",
+      "Request status tracking"
+    ],
+    "designMoves": [
+      "Add request receipts",
+      "Add ‘recent activity’ and sessions view",
+      "Add export/delete status history"
+    ],
+    "pitfalls": [
+      "No confirmation/receipt",
+      "No way to review recent access or changes"
+    ],
+    "evaluativeQuestions": [
+      "Can the user review what happened later?",
+      "Is there a receipt or log for critical actions?"
+    ],
+    "heuristicsSupported": [
+      "H-01",
+      "H-06"
+    ],
+    "evidenceIds": [
+      "E-03"
+    ],
+    "gdprExpectations": [
+      {
+        "expectationId": "GDPR-A15-Processing-Overview-Visible",
+        "strength": "Secondary",
+        "notes": "Reviewability overlaps transparency."
+      },
+      {
+        "expectationId": "GDPR-A20-Portability-Explained",
+        "strength": "Secondary",
+        "notes": "Receipts/status in export flows."
+      },
+      {
+        "expectationId": "GDPR-A17-Deletion-Scope-Explained",
+        "strength": "Secondary",
+        "notes": "Receipts/status in deletion flows."
+      },
+      {
+        "expectationId": "GDPR-A12-Accessible-Notice-Presentation",
+        "strength": "Secondary",
+        "notes": "Status/receipt visibility depends on accessible presentation."
+      }
+    ]
+  }
+}
